@@ -28,7 +28,7 @@
     "email": "gwagner57@googlemail.com"
   },
   "dependencies": {
-    "firebase": "^9.22.2",
+    "firebase": "^10.9.0",
     "firebase-firestore-lite": "^1.0.3"
   },
   "scripts": {
